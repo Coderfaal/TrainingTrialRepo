@@ -1,7 +1,11 @@
 public class Hello implements java.io.searilizible 
 
 
+		static void method(){
+			System.out.println("from method");
 
+
+		}
 
 
 {
